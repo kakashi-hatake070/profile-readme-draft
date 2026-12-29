@@ -10,7 +10,7 @@ This repository contains code and resources for **kakashi-hatake07**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kakashi-hatake070/kakashi-hatake07.git
+   git clone https://github.com/kakashi-hatake070/profile-readme-draft.git
    ```
 2. Open the folder and run project-specific files/instructions.
 
